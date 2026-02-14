@@ -1,0 +1,13 @@
+---
+description: CSS and styling conventions for the calculator
+globs: "**/*.css"
+alwaysApply: false
+---
+
+# Styling
+
+- **Scope**: Global reset/layout in `src/index.css`; calculator UI in `src/App.css`.
+- **Naming**: Use a single block for the app (`.calculator`), then elements (`.display`, `.buttons`) and modifiers (`.btn`, `.btn-number`, `.btn-operator`, `.btn-clear`, `.btn-equals`, `.btn-zero`). No BEM double underscores; keep names short and consistent.
+- **Layout**: Use CSS Grid for the button grid (e.g. `grid-template-columns: repeat(4, 1fr)`); use `grid-column: span 2` for the zero button and `grid-row: span 2` for the equals button.
+- **Theme**: Current design is dark (e.g. `#1a1a2e`, `#2d2d44`). Keep contrast and touch targets (e.g. ~56px height) when changing styles.
+- **Interactivity**: Use `:hover` and `:active` (or `transform: scale(0.96)`) for button feedback; avoid removing focus outlines without a visible alternative.

@@ -1,0 +1,18 @@
+---
+description: Project overview and tech stack for vibe-coding-calculator
+alwaysApply: true
+---
+
+# Vibe Coding Calculator – Project Overview
+
+- **Stack**: React 18, TypeScript, Vite 5.
+- **Entry**: `index.html` → `src/main.tsx` → `src/App.tsx`.
+- **Styles**: Global in `src/index.css`; component-specific in `src/App.css` (colocated with `App.tsx`).
+- **Build**: `npm run dev` / `npm run build`; no backend or env vars required.
+
+## Conventions
+
+- Use functional components and hooks only.
+- Prefer `useCallback` for handlers passed to children or used in dependency arrays.
+- Define small, explicit types (e.g. `type Operator = '+' | '-' | '×' | '÷' | null`) in the same file or a nearby types file.
+- Keep the app a single-page calculator; add new features (e.g. history) as optional enhancements without changing core behavior unless requested.
